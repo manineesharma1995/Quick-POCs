@@ -1,0 +1,60 @@
+{
+  "prd": {
+    "title": "�� Cursor AI Code Editor - Product Requirements Document (PRD)",
+    "id": "65837",
+    "url": "/spaces/TS/pages/65837/Cursor+AI+Code+Editor+-+Product+Requirements+Document+PRD"
+  },
+  "dependencies": [
+    {
+      "area": "configuration",
+      "description": "Configuration",
+      "line": "Configuration"
+    },
+    {
+      "area": "configuration",
+      "description": "Development environment setup, build systems, deployment pipelines, and configuration management for multi-platform support",
+      "line": "Development environment setup, build systems, deployment pipelines, and configuration management for multi-platform support"
+    },
+    {
+      "area": "visibility",
+      "description": "Visibility",
+      "line": "Visibility"
+    },
+    {
+      "area": "incidents",
+      "description": "Incidents",
+      "line": "Incidents"
+    }
+  ],
+  "tickets": [
+    {
+      "key": "MDP-53",
+      "area": "configuration",
+      "ticketKey": "MDP-53",
+      "theme": "Increase Revenue",
+      "url": "https://manineesharma1995.atlassian.net/browse/MDP-53"
+    },
+    {
+      "key": "MDP-54",
+      "area": "configuration",
+      "ticketKey": "MDP-54",
+      "theme": "Increase Revenue",
+      "url": "https://manineesharma1995.atlassian.net/browse/MDP-54"
+    },
+    {
+      "key": "MDP-55",
+      "area": "visibility",
+      "ticketKey": "MDP-55",
+      "theme": "Delight Users",
+      "url": "https://manineesharma1995.atlassian.net/browse/MDP-55"
+    },
+    {
+      "key": "MDP-56",
+      "area": "incidents",
+      "ticketKey": "MDP-56",
+      "theme": "Operational Excellence",
+      "url": "https://manineesharma1995.atlassian.net/browse/MDP-56"
+    }
+  ],
+  "timestamp": "2025-08-25T21:29:30.213Z"
+}

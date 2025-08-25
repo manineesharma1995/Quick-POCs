@@ -1,0 +1,58 @@
+# Demo Configuration with Rich Custom Fields
+confluence:
+  space_key: "TS"
+  prd_title: "🤖 Cursor AI Code Editor - Product Requirements Document (PRD)"
+  
+jira:
+  project_key: "MDP"
+  issue_type: "Task"
+  
+  # Dependency area to ticket mapping
+  dependency_mapping:
+    "configuration": "ADELPHI"
+    "visibility": "netvis"
+    "incidents": "AI Ops"
+  
+  # Rich custom fields for demo
+  custom_fields:
+    "configuration":  # ADELPHI tickets
+      theme: "Increase Revenue"
+      priority: "High"
+      story_points: "5"
+      epic_link: "MDP-EPIC-REVENUE"
+      business_value: "High"
+      risk_level: "Medium"
+      estimated_effort: "2 weeks"
+      team_capacity: "80%"
+      dependencies: "None"
+      acceptance_criteria: "Configuration system deployed and tested across all platforms"
+      
+    "visibility":  # netvis tickets
+      theme: "Delight Users"
+      priority: "Medium"
+      story_points: "3"
+      epic_link: "MDP-EPIC-USER-EXPERIENCE"
+      business_value: "Medium"
+      risk_level: "Low"
+      estimated_effort: "1 week"
+      team_capacity: "60%"
+      dependencies: "Configuration system must be ready"
+      acceptance_criteria: "Visibility features working and user feedback positive"
+      
+    "incidents":  # AI Ops tickets
+      theme: "Operational Excellence"
+      priority: "High"
+      story_points: "8"
+      epic_link: "MDP-EPIC-OPERATIONS"
+      business_value: "High"
+      risk_level: "High"
+      estimated_effort: "3 weeks"
+      team_capacity: "90%"
+      dependencies: "Both configuration and visibility systems"
+      acceptance_criteria: "Incident response time under 5 minutes, 99.9% uptime"
+  
+  # Default labels for all tickets
+  default_labels:
+    - "scm-q1-fy-26"
+    - "auto-generated"
+    - "from-prd"

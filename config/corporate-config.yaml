@@ -1,0 +1,20 @@
+projects:
+  MDP:
+    dependency_mapping:
+      configuration: "ADELPHI"
+      visibility: "netvis"
+      incidents: "AI Ops"
+    team_notifications:
+      configuration: ["adelphi-team@company.com"]
+      visibility: ["netvis-team@company.com"]
+      incidents: ["aiops-team@company.com"]
+  
+  PROJ2:
+    dependency_mapping:
+      frontend: "UI-TEAM"
+      backend: "API-TEAM"
+      database: "DB-TEAM"
+    team_notifications:
+      frontend: ["ui-team@company.com"]
+      backend: ["api-team@company.com"]
+      database: ["db-team@company.com"]

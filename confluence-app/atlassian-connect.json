@@ -1,0 +1,30 @@
+{
+  "key": "prd-jira-automation",
+  "name": "PRD to Jira Automation",
+  "description": "Automatically create Jira tickets from PRD dependencies",
+  "vendor": {
+    "name": "Your Company",
+    "url": "https://yourcompany.com"
+  },
+  "baseUrl": "https://your-automation-app.com",
+  "authentication": {
+    "type": "jwt"
+  },
+  "lifecycle": {
+    "installed": "/installed"
+  },
+  "modules": {
+    "pageButtons": [
+      {
+        "location": "toolbar",
+        "text": "Create Jira Tickets",
+        "icon": {
+          "width": 16,
+          "height": 16,
+          "url": "/images/icon.png"
+        },
+        "url": "/create-tickets?pageId={page.id}&spaceKey={space.key}"
+      }
+    ]
+  }
+}
