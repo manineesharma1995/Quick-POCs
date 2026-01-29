@@ -11,6 +11,17 @@ dependency-results-*.json
 .vscode/
 .idea/
 
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+venv/
+
+# OAuth credentials and tokens
+gcp-oauth.keys.json
+*.keys.json
+.mcp-gcal/
+
 # OS generated files
 .DS_Store
 Thumbs.db
